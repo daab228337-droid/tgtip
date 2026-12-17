@@ -1,8 +1,16 @@
 {
+  "functions": {
+    "api/img.js": { "maxDuration": 15 },
+    "api/vid.js": { "maxDuration": 30 }
+  },
   "rewrites": [
     {
-      "source": "/:path*",
-      "destination": "https://api.telegram.org/:path*"
+      "source": "/bot:token/:path*",
+      "destination": "https://api.telegram.org/bot:token/:path*"
+    },
+    {
+      "source": "/file/bot:token/:path*",
+      "destination": "https://api.telegram.org/file/bot:token/:path*"
     }
   ]
 }
